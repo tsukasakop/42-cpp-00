@@ -4,9 +4,10 @@
 # Executables
 ex00/megaphone
 ex01/phonebook
-ex02/account
-
+tests/test_megaphone
+tests/test_phonebook
+tests/test_contact
 # macOS
 .DS_Store
-
+.vscode
 *.pdf
